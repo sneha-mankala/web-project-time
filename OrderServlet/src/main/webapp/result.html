@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Tracker</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#1d3557;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:#4b6fa9;
+padding:60px;
+border-radius:25px;
+text-align:center;
+width:600px;
+}
+
+.free{
+font-size:60px;
+color:#ff5a5a;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>ACE Canteen: Order Tracker</h2>
+
+<p id="orderTime"></p>
+
+<hr>
+
+<h1 class="free">FREE SAMOSA!</h1>
+
+<p id="elapsed"></p>
+
+</div>
+
+<script>
+
+let start = localStorage.getItem("orderTime");
+
+let now = Date.now();
+
+let diff = Math.floor((now-start)/1000);
+
+let minutes = Math.floor(diff/60);
+let seconds = diff%60;
+
+document.getElementById("orderTime").innerHTML =
+"Order Placed at: " + new Date(Number(start)).toLocaleString();
+
+document.getElementById("elapsed").innerHTML =
+"Time Elapsed: "+minutes+" mins "+seconds+" secs";
+
+</script>
+
+</body>
+</html>

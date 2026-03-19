@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ACE Canteen</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#1d3557,#3a6ea5);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+}
+
+.container{
+background:#4b6fa9;
+padding:60px;
+border-radius:25px;
+text-align:center;
+width:500px;
+}
+
+button{
+background:#4CAF50;
+color:white;
+border:none;
+padding:20px 40px;
+font-size:20px;
+border-radius:40px;
+cursor:pointer;
+}
+
+button:hover{
+background:#3e8e41;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ACE Canteen</h1>
+
+<p>Your samosas are just a click away.</p>
+
+<button onclick="startOrder()">START ORDER</button>
+
+<p style="margin-top:20px;">3 Mins or it's FREE!</p>
+
+</div>
+
+<script>
+
+function startOrder(){
+
+localStorage.setItem("orderTime", Date.now());
+
+window.location="timer.html";
+
+}
+
+</script>
+
+</body>
+</html>

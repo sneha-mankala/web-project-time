@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Preparing Order</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#1d3557;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:#4b6fa9;
+padding:50px;
+border-radius:20px;
+text-align:center;
+}
+
+#timer{
+font-size:40px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Preparing your samosa...</h2>
+
+<p>Please wait</p>
+
+<div id="timer">03:00</div>
+
+</div>
+
+<script>
+
+let time = 180;
+
+let countdown = setInterval(function(){
+
+let minutes = Math.floor(time/60);
+let seconds = time%60;
+
+document.getElementById("timer").innerHTML =
+minutes + ":" + (seconds<10 ? "0"+seconds : seconds);
+
+time--;
+
+if(time<0){
+
+clearInterval(countdown);
+
+window.location="result.html";
+
+}
+
+},1000);
+
+</script>
+
+</body>
+</html>
