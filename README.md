@@ -22,7 +22,7 @@ The application allows users to place orders and view results dynamically.
 2. Configure Apache Tomcat server
 3. Run project on server
 4. Open browser:
-   http://localhost:8080/your-project-name/
+   http://localhost:8080/OrderServlet
 
 ## 👩‍💻 Author
 Sneha
